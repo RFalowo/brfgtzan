@@ -1,0 +1,5 @@
+experiments/gtzan_tempo/data/
+experiments/gtzan_tempo/runs/
+experiments/gtzan_tempo/__pycache__/
+*.npy
+*.pt
